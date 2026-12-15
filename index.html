@@ -2708,7 +2708,12 @@ input:not(.site *),select:not(.site *),textarea:not(.site *){font-family:var(--t
 .fx-nav button:hover{background:#F1E6D3}
 .fx-nav svg{width:20px;height:20px}
 @media (max-width:700px){
-  .lp-feat .lp-tile{flex-basis:72vw!important;max-width:290px}
+  .lp-feat .lp-tiles{gap:14px!important}
+  .lp-feat .lp-tile{flex-basis:38vw!important;max-width:200px;gap:10px}
+  .lp-feat .lp-tile .strip{padding:0 20px 0 2px!important}
+  .lp-feat .lp-tile .strip b{font-size:15px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lp-feat .lp-tile .strip span{font-size:13px}
+  .lp-feat .lp-tile .strip::after{width:14px;height:14px;right:0;top:2px}
   .lp-feat .head .lp-hghost{display:none}
   .fx-nav{display:none}
   .lp-tile .strip span,.lp-tile .strip span.free{font-size:14px}

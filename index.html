@@ -2669,6 +2669,55 @@ input:not(.site *),select:not(.site *),textarea:not(.site *){font-family:var(--t
   .ct2-go{width:46px;height:46px}
 }
 @media (prefers-reduced-motion:reduce){.lp-cta2 h2 em{animation:none}}
+/* design tiles v2: open phone mockups, name + category below, swipe row on the home page */
+.lp-tile{background:none!important;border:0!important;outline:0!important;box-shadow:none!important;overflow:visible;gap:14px;grid-template-rows:auto auto}
+.lp-tile::after{content:none}
+.lp-tile:hover{transform:none;box-shadow:none}
+.lp-tile .pv{padding:0!important;background:none!important}
+.lp-tile:focus-visible{outline:2px solid #A67A1F!important;outline-offset:6px}
+.ph-mock{box-sizing:border-box;width:100%;max-width:300px;aspect-ratio:9/19.3;border-radius:clamp(26px,15cqw,46px);padding:2.6%;background:linear-gradient(150deg,#E9E1D3 0%,#B9AD99 18%,#F4EEE3 34%,#9E927F 62%,#DCD3C3 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),0 0 0 1px rgba(90,70,40,.35),0 30px 44px -26px rgba(70,45,15,.55),0 10px 18px -12px rgba(70,45,15,.35)}
+.ph-mock::before{right:-3px;top:27%;width:3px;height:14%;border-radius:0 3px 3px 0;background:linear-gradient(90deg,#9E927F,#D8CEBD)}
+.ph-mock::after{left:-3px;top:19%;width:3px;height:6%;border-radius:3px 0 0 3px;background:linear-gradient(270deg,#9E927F,#D8CEBD);box-shadow:0 calc(4px + 9cqw) 0 #B4A893,0 calc(8px + 20cqw) 0 #B4A893}
+.ph-bez{position:relative;height:100%;border-radius:clamp(22px,13cqw,42px);background:#0c0a0b;padding:3.2%;box-sizing:border-box}
+.ph-scr{border-radius:clamp(18px,11cqw,36px)}
+.ph-isl{top:calc(2.6% + 5.6cqw);width:31%;height:8.6cqw}
+.ph-isl::after{content:"";position:absolute;right:13%;top:50%;width:2.6cqw;height:2.6cqw;border-radius:50%;transform:translateY(-50%);background:radial-gradient(circle at 35% 35%,#3b4a66,#0d1018 70%)}
+.ph-sb{position:absolute;z-index:3;left:calc(5.8% + 6cqw);right:calc(5.8% + 6cqw);top:calc(2.6% + 6.6cqw);display:flex;justify-content:space-between;align-items:center;font:600 4.6cqw/1 -apple-system,"SF Pro Text","Inter Tight",system-ui,sans-serif;letter-spacing:-.01em;color:#fff;mix-blend-mode:difference;pointer-events:none}
+.ph-sb i{display:flex;gap:1.4cqw;align-items:center;font-style:normal}
+.ph-sb svg{height:3.6cqw;width:auto;fill:currentColor}
+.ph-home{bottom:calc(2.6% + 4.4cqw);width:36%;height:1.5cqw}
+.lp-tile:hover .ph-mock{transform:translateY(-6px)}
+.lp-tile .strip{position:relative;display:grid!important;gap:3px;background:none!important;border:0!important;padding:0 34px 0 6px!important;max-width:300px;width:100%;margin-inline:auto;box-sizing:border-box}
+.lp-tile .strip b{font:700 clamp(17px,1.2vw + 10px,20px)/1.15 var(--t-head)!important;letter-spacing:-.025em!important;color:#2A1E12}
+.lp-tile .strip span,.lp-tile .strip span.free{font:500 15px/1.3 var(--t-body,inherit);color:#8A7660;white-space:normal}
+.lp-tile .strip::after{content:"";position:absolute;right:6px;top:3px;width:18px;height:18px;background:#6E5D48;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .3s}
+.lp-tile:hover .strip::after{transform:translate(2px,-2px);background:#A67A1F}
+.lp-tile{align-content:start}
+.lp-ctile .ct-box{box-sizing:border-box;aspect-ratio:9/19.3;max-width:300px;border-radius:clamp(26px,3vw,46px)}
+.lp-tiles{row-gap:clamp(28px,4vw,44px)}
+/* home: one swipeable row */
+.lp-feat .lp-tiles{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:clamp(16px,2vw,28px)!important;max-width:none!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--m,20px);padding:10px var(--m,20px) 18px;margin-inline:calc(var(--m,20px) * -1)!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.lp-feat .lp-tiles::-webkit-scrollbar{display:none}
+.lp-feat .lp-tile{flex:0 0 clamp(230px,24vw,290px)!important;scroll-snap-align:start}
+.fx-more{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-top:clamp(18px,2.5vw,30px)}
+.fx-all{display:inline-flex;align-items:center;gap:12px;padding:17px 30px;border-radius:999px;background:#F1E6D3;border:1px solid rgba(166,122,31,.22);color:#2A1E12;font:700 17px/1 var(--t-head);letter-spacing:-.02em;text-decoration:none;transition:background .2s,transform .2s}
+.fx-all svg{width:18px;height:18px}
+.fx-all:hover{background:#EAD9BB;transform:translateY(-1px)}
+.fx-nav{display:flex;gap:10px}
+.fx-nav button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(166,122,31,.35);background:#FFFBF3;color:#2A1E12;display:grid;place-items:center;cursor:pointer;transition:background .2s}
+.fx-nav button:hover{background:#F1E6D3}
+.fx-nav svg{width:20px;height:20px}
+@media (max-width:700px){
+  .lp-feat .lp-tile{flex-basis:72vw!important;max-width:290px}
+  .lp-feat .head .lp-hghost{display:none}
+  .fx-nav{display:none}
+  .lp-tile .strip span,.lp-tile .strip span.free{font-size:14px}
+  .lp-des .lp-tiles:not(#featured *) .lp-tile .strip{padding:0 20px 0 2px!important}
+  .lp-des .lp-tiles:not(#featured *) .lp-tile .strip b{font-size:15px!important}
+  .lp-des .lp-tiles:not(#featured *) .lp-tile .strip span{font-size:12.5px}
+  .lp-des .lp-tiles:not(#featured *) .lp-tile .strip::after{width:14px;height:14px;right:0}
+}
+@media (prefers-reduced-motion:reduce){.lp-feat .lp-tiles{scroll-behavior:auto}}
 </style>
 </head><body>
 <link rel="stylesheet" href="loader.css"><div id="aw-loader" role="status" aria-live="polite" aria-label="Aradhanawa loading"><div class="aw-ld-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="aw-ld-box"><svg class="aw-ld-lotus" viewBox="0 0 120 84" aria-hidden="true"><defs><linearGradient id="aw-ld-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF1DC"/><stop offset=".55" stop-color="#EBD3A0"/><stop offset="1" stop-color="#C9A25E"/></linearGradient><radialGradient id="aw-ld-halo"><stop offset="0" stop-color="#F3DFB2" stop-opacity=".9"/><stop offset="1" stop-color="#F3DFB2" stop-opacity="0"/></radialGradient></defs><circle class="aw-ld-glow" cx="60" cy="46" r="40"/><circle class="aw-ld-dot" cx="38" cy="14" r="1.3"/><circle class="aw-ld-dot" cx="84" cy="10" r="1"/><circle class="aw-ld-dot" cx="96" cy="26" r="1.2"/><ellipse class="aw-ld-water" cx="60" cy="65.8" rx="49.7" ry="6.8"/><path class="aw-ld-p l2" d="M60 64C39.1 66.2 19.5 53 10.3 31C22.6 28.8 34.5 31.4 42.4 37.6Z"/><path class="aw-ld-p r2" d="M60 64C80.9 66.2 100.5 53 109.7 31C97.4 28.8 85.5 31.4 77.6 37.6Z"/><path class="aw-ld-p l1" d="M60 64C41.5 59.6 28.8 38.5 31 12.1C42.4 16 52.1 24 57.4 33.2Z"/><path class="aw-ld-p r1" d="M60 64C78.5 59.6 91.2 38.5 89 12.1C77.6 16 67.9 24 62.6 33.2Z"/><path class="aw-ld-p c" d="M60 64C45 50.8 43.3 24.4 60 4.6C76.7 24.4 75 50.8 60 64Z"/></svg><p class="aw-ld-name">Aradhanawa</p><div class="aw-ld-si" lang="si">ආරාධනාව</div><div class="aw-ld-rule" aria-hidden="true"><span></span><b></b><span></span></div><div class="aw-ld-tag">Digital invitations</div></div><div class="aw-ld-bar" aria-hidden="true"><i></i></div></div><script src="loader.js" defer></script>
@@ -4133,7 +4182,8 @@ function render(){
     feat:()=>`<section class="lp-ch lp-paper g lp-des lp-feat" id="featured" data-f="paper">
       ${lpOrn()}<div class="head"><div><span class="lp-eb">Card templates</span><h2>Pick a card, <em>make it yours</em></h2><p>Every function has a free design. Custom designs are drawn for you by our team.</p></div>
       <a class="lp-hghost" href="#designs">See all ${(designItems().match(/data-pick=/g)||[]).length} designs →</a></div>
-      <div class="lp-tiles all" id="drow">${designItems("feat")}</div></section>`,
+      <div class="lp-tiles all" id="drow">${designItems("feat")}</div>
+      <div class="fx-more"><a class="fx-all" href="#designs">Browse all designs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><div class="fx-nav"><button type="button" data-fx="-1" aria-label="Previous designs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" data-fx="1" aria-label="Next designs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button></div></div></section>`,
     real:()=>`<section class="lp-real" id="guests" data-f="paper">
       <figure class="rl-ph rv"><img src="img/guest-ivory-960.webp" srcset="img/guest-ivory-960.webp 960w, img/guest-ivory-1600.webp 1600w" sizes="(max-width:900px) 92vw, 52vw" width="1600" height="1074" loading="lazy" decoding="async" alt="A guest at a wedding holding a phone that shows an Aradhanawa invitation"></figure>
       <div class="rl-txt rv" style="--d:120ms">${lpOrn()}<span class="lp-eb">What your guests see</span><h2>A real invitation, <em>opened in WhatsApp</em></h2>
@@ -4300,7 +4350,8 @@ function customCardFlow(type){
     <p class="note">Pay securely through Dialog Genie, then send your photos on WhatsApp.</p>`);
 }
 /* Design tiles show each card full screen inside a small phone, the way guests will see it. */
-function phMock(inner){ return `<div class="ph-mock"><span class="ph-isl" aria-hidden="true"></span><div class="ph-scr">${inner}</div><span class="ph-home" aria-hidden="true"></span></div>` }
+const PH_SB=`<span class="ph-sb" aria-hidden="true"><b>9:41</b><i><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12"><path d="M8 2.2c2.4 0 4.6.9 6.2 2.5l1.2-1.2A10.4 10.4 0 0 0 8 .5 10.4 10.4 0 0 0 .6 3.5l1.2 1.2A8.7 8.7 0 0 1 8 2.2zm0 3.4c1.5 0 2.8.6 3.8 1.5L13 5.9A7 7 0 0 0 8 3.9a7 7 0 0 0-5 2l1.2 1.2c1-.9 2.3-1.5 3.8-1.5zM8 9a1.6 1.6 0 0 0-1.2.5L8 11.5l1.2-2A1.6 1.6 0 0 0 8 9z"/></svg><svg viewBox="0 0 27 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" opacity=".5"/><rect x="2.2" y="2.2" width="18.6" height="7.6" rx="1.8"/><path d="M24.5 4v4c.8-.3 1.4-1.1 1.4-2s-.6-1.7-1.4-2z" opacity=".5"/></svg></i></span>`;
+function phMock(inner){ return `<div class="ph-mock"><div class="ph-bez"><div class="ph-scr">${inner}</div></div><span class="ph-isl" aria-hidden="true"></span>${PH_SB}<span class="ph-home" aria-hidden="true"></span></div>` }
 function designItems(filter){
   const out=[];
   for(const [k,T] of Object.entries(TYPES)){
@@ -4546,6 +4597,8 @@ function tick(){
   });
 }
 setInterval(tick,1000);
+/* home design row: previous / next arrows scroll one phone at a time */
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-fx]"); if(!b) return; const r=b.closest(".lp-feat").querySelector(".lp-tiles"), t=r.querySelector(".lp-tile"); r.scrollBy({left:(+b.dataset.fx)*((t?t.offsetWidth:260)+24),behavior:"smooth"}) });
 document.addEventListener("click",e=>{
   const go=e.target.closest("[data-go]"); if(go){ const t=document.getElementById(go.dataset.go); t&&t.scrollIntoView({behavior:"smooth",block:"start"}); return }
   const f=e.target.closest("[data-rsvp]"); if(!f) return;

@@ -2723,6 +2723,15 @@ input:not(.site *),select:not(.site *),textarea:not(.site *){font-family:var(--t
   .lp-des .lp-tiles:not(#featured *) .lp-tile .strip::after{width:14px;height:14px;right:0}
 }
 @media (prefers-reduced-motion:reduce){.lp-feat .lp-tiles{scroll-behavior:auto}}
+/* phone frame: thin dark edge only, no light outer shell */
+.ph-mock{padding:1.1%!important;background:linear-gradient(150deg,#5a5356,#1c1819 40%,#3d3739)!important;box-shadow:0 0 0 .5px rgba(0,0,0,.6),0 26px 40px -24px rgba(50,30,10,.55),0 8px 16px -10px rgba(50,30,10,.35)!important}
+.lp-nav .nv-thc .ph-mock{box-shadow:0 0 0 1px rgba(201,153,58,.35),0 16px 22px -12px rgba(0,0,0,.75)!important}
+.ph-mock::before{right:-2px;width:2px;background:#3a3436!important}
+.ph-mock::after{left:-2px;width:2px;background:#3a3436!important;box-shadow:0 calc(4px + 9cqw) 0 #3a3436,0 calc(8px + 20cqw) 0 #3a3436!important}
+.ph-bez{border-radius:clamp(24px,14cqw,44px);padding:2.8%}
+.ph-isl{top:calc(1.1% + 5.4cqw)}
+.ph-sb{top:calc(1.1% + 6.4cqw);left:calc(4% + 6cqw);right:calc(4% + 6cqw)}
+.ph-home{bottom:calc(1.1% + 4.2cqw)}
 /* mobile menu strip: the same phone mockups as the design tiles */
 .lp-nav .nv-strip{gap:14px;padding:6px 16px 6px}
 .lp-nav .nv-th{width:128px;gap:10px}
